@@ -4,40 +4,76 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>C-Block - Community & Perks</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="Img/Logo.png" type="image/png" />
 </head>
-<body>
+<body class="page-body">
 
-<!-- Navbar -->
-<nav class="navbar">
-  <div class="logo">
-    <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
-  </div>
-  <ul class="nav-links">
-    <li><a href="clothing.html">Clothing</a></li>
-    <li><a href="community.html" class="active">Community & Perks</a></li>
-    <li><a href="join.html">Join the Team</a></li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="contact.html">Contact Us</a></li>
-  </ul>
-</nav>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="clothing.html">Clothing</a></li>
+      <li><a href="community.html" class="active">Community & Perks</a></li>
+      <li><a href="join.html">Join the Team</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li>
+  <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+</li>
 
-<section class="welcome">
-  <h2>Community & Perks</h2>
-  <p>Your clothes are your ticket into the CBlock lifestyle.</p>
+    </ul>
+  </nav>
 
-  <div class="community-sections">
-    <h3>Events</h3>
-    <p>Access passes, behind-the-scenes, invites.</p>
+  <!-- Page Content -->
+  <section class="page-content">
+    <h2>Community & Perks</h2>
+    <p>Your clothes are your ticket into the CBlock lifestyle. Gain exclusive access to events, competitions, and campaigns.</p>
 
-    <h3>Competitions</h3>
-    <p>Model contests, influencer campaigns.</p>
+    <div class="community-sections">
+      <div class="community-card">
+        <h3>Events</h3>
+        <p>Access passes, behind-the-scenes invites, and more.</p>
+      </div>
+      <div class="community-card">
+        <h3>Competitions</h3>
+        <p>Model contests, influencer campaigns, and exciting prizes.</p>
+      </div>
+      <div class="community-card">
+        <h3>Campaigns</h3>
+        <p>Participate in influencer/brand activations and collaborations.</p>
+      </div>
+    </div>
 
-    <h3>Campaigns</h3>
-    <p>Join our influencer/brand activations.</p>
-  </div>
-</section>
+    <!-- Sign-Up Section -->
+    <section class="signup-section">
+      <h2>Join the Movement</h2>
+      <p>Sign up to stay connected with events, drops, and perks.</p>
+      <form class="join-form">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <button class="btn" type="submit">Sign Up</button>
+      </form>
+    </section>
+  </section>
 
-<script src="script.js"></script>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 C-Block. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="Index.html">Home</a>
+        <a href="clothing.html">Clothing</a>
+        <a href="community.html">Community</a>
+        <a href="join.html">Join</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

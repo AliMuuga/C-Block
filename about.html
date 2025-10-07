@@ -4,29 +4,61 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>C-Block - About Us</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="Img/Logo.png" type="image/png" />
 </head>
-<body>
+<body class="page-body">
 
-<!-- Navbar -->
-<nav class="navbar">
-  <div class="logo">
-    <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
-  </div>
-  <ul class="nav-links">
-    <li><a href="clothing.html">Clothing</a></li>
-    <li><a href="community.html">Community & Perks</a></li>
-    <li><a href="join.html">Join the Team</a></li>
-    <li><a href="about.html" class="active">About Us</a></li>
-    <li><a href="contact.html">Contact Us</a></li>
-  </ul>
-</nav>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="clothing.html">Clothing</a></li>
+      <li><a href="community.html">Community & Perks</a></li>
+      <li><a href="join.html">Join the Team</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li>
+  <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+</li>
 
-<section class="welcome">
-  <h2>About C-Block</h2>
-  <p>We’re building a community that combines fashion, events, and opportunities. Our mission is to empower creatives and fashion lovers to be part of something bigger.</p>
-</section>
+    </ul>
+  </nav>
 
-<script src="script.js"></script>
+  <!-- Page Content -->
+  <section class="page-content">
+    <h2>About C-Block</h2>
+    <p>We’re building a community that combines fashion, events, and opportunities. Our mission is to empower creatives and fashion lovers to be part of something bigger.</p>
+
+    <!-- Optional Sign-Up Section -->
+    <section class="signup-section">
+      <h2>Join Our Newsletter</h2>
+      <p>Get updates on new drops, events, and community perks.</p>
+      <form class="join-form">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <button class="btn" type="submit">Sign Up</button>
+      </form>
+    </section>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 C-Block. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="Index.html">Home</a>
+        <a href="clothing.html">Clothing</a>
+        <a href="community.html">Community</a>
+        <a href="join.html">Join</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

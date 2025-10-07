@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>C-Block - Home</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="Img/Logo.png">
 </head>
-<body>
+<body class="landing-page">
 
+<!-- Navbar -->
 <nav class="navbar">
   <div class="logo">
-    <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
+    <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo"></a>
   </div>
   <ul class="nav-links">
     <li><a href="clothing.html">Clothing</a></li>
@@ -19,46 +21,64 @@
     <li><a href="about.html">About Us</a></li>
     <li><a href="contact.html">Contact Us</a></li>
   </ul>
-  </div>
-</div>
-
 </nav>
 
+<!-- Hero Section -->
+<section class="hero">
+  <div class="slideshow">
+    <img src="Img/main.jpg" class="slide active" />
+    <img src="Img/Image1.jpg" class="slide" />
+    <img src="Img/Image2.jpg" class="slide" />
+    <img src="Img/Image3.jpg" class="slide" />
+    <img src="Img/Image4.jpg" class="slide" />
+  </div>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="slideshow">
-      <img src="Img/main.jpg" class="slide active" />
-      <img src="Img/Image1.jpg" class="slide" />
-      <img src="Img/Image2.jpg" class="slide" />
-      <img src="Img/Image3.jpg" class="slide" />
-      <img src="Img/Image4.jpg" class="slide" />
+  <div class="hero-text">
+    <h1>Be Part of the C-Block movement</h1>
+    <p>Shop our clothes, access exclusive events and unlock opportunities</p>
+    <div class="cta">
+      <a href="clothing.html" class="btn">SHOP NOW</a>
+      <a href="join.html" class="btn">JOIN NOW</a>
     </div>
+  </div>
+</section>
 
-    <div class="hero-text">
-      <h1>Be Part of the C-Block movement</h1>
-      <p>Shop our clothes, access exclusive events and unlock opportunities</p>
-      <div class="cta">
-       <a href="clothing.html" class="btn">SHOP NOW</a>
-       <a href="join.html" class="btn">JOIN NOW</a>
+<!-- Welcome Section -->
+<section class="welcome">
+  <h2 class="drop-text">Welcome to C-BLOCK</h2>
+  <p class="drop-text">
+    CBlock isn’t just a clothing brand — it’s a movement.  
+    We blend fashion, events, and community hustle into one lifestyle.  
+    Every item you wear unlocks access to exclusive events, contests, and brand campaigns.  
+    Be part of the next wave of creativity, connection and opportunity.
+  </p>
+</section>
 
-      </div>
+<!-- Sign Up Section -->
+<section class="sign-up">
+  <h2>Join Our Mailing List</h2>
+  <p>Be the first to know about new drops, events & perks!</p>
+  <form>
+    <input type="email" placeholder="Your Email" required>
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>© 2025 C-Block. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="Index.html">Home</a>
+      <a href="clothing.html">Clothing</a>
+      <a href="community.html">Community</a>
+      <a href="join.html">Join</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
     </div>
-  </section>
+  </div>
+</footer>
 
-  <!-- Welcome Section -->
-  <section class="welcome">
-    <h2 class="drop-text">Welcome to C-BLOCK</h2>
-    <p class="drop-text">
-      CBlock isn’t just a clothing brand — it’s a movement.  
-      We blend fashion, events, and community hustle into one lifestyle.  
-      Every item you wear unlocks access to exclusive events, contests, and brand campaigns.  
-      Be part of the next wave of creativity, connection and opportunity.
-    </p>
-  </section>
-  
-
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

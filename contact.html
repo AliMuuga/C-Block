@@ -4,42 +4,74 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>C-Block - Contact</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="Img/Logo.png" type="image/png" />
 </head>
-<body>
+<body class="page-body">
 
-<!-- Navbar -->
-<nav class="navbar">
-  <div class="logo">
-    <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
-  </div>
-  <ul class="nav-links">
-    <li><a href="clothing.html">Clothing</a></li>
-    <li><a href="community.html">Community & Perks</a></li>
-    <li><a href="join.html">Join the Team</a></li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="contact.html" class="active">Contact Us</a></li>
-  </ul>
-</nav>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="clothing.html">Clothing</a></li>
+      <li><a href="community.html">Community & Perks</a></li>
+      <li><a href="join.html">Join the Team</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+      <li>
+  <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+</li>
 
-<section class="welcome">
-  <h2>Contact Us</h2>
+    </ul>
+  </nav>
 
-  <form class="join-form">
-    <input type="text" name="name" placeholder="Full Name" required>
-    <input type="email" name="email" placeholder="Email" required>
-    <textarea name="message" placeholder="Your Message" required></textarea>
-    <button class="btn" type="submit">Send Message</button>
-  </form>
+  <!-- Page Content -->
+  <section class="page-content">
+    <h2>Contact Us</h2>
 
-  <div class="contact-info">
-    <p>WhatsApp: +27 XXX XXX XXX</p>
-    <p>Email: info@cblock.com</p>
-    <p>Instagram: @CBlock</p>
-    <p>TikTok: @CBlock</p>
-  </div>
-</section>
+    <form class="join-form">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
 
-<script src="script.js"></script>
+    <div class="contact-info">
+      <p>WhatsApp: +27 XXX XXX XXX</p>
+      <p>Email: info@cblock.com</p>
+      <p>Instagram: @CBlock</p>
+      <p>TikTok: @CBlock</p>
+    </div>
+
+    <!-- Optional Sign-Up Section -->
+    <section class="signup-section">
+      <h2>Stay Connected</h2>
+      <p>Sign up to receive updates on events, drops, and perks.</p>
+      <form class="join-form">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <button class="btn" type="submit">Sign Up</button>
+      </form>
+    </section>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 C-Block. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="Index.html">Home</a>
+        <a href="clothing.html">Clothing</a>
+        <a href="community.html">Community</a>
+        <a href="join.html">Join</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

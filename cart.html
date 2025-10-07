@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C-Block - Shopping Cart</title>
+  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="Img/Logo.png" type="image/png" />
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="Index.html"><img src="Img/Logo.png" alt="CBlock Logo" /></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="clothing.html">Clothing</a></li>
+      <li><a href="community.html">Community & Perks</a></li>
+      <li><a href="join.html">Join the Team</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li>
+  <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+</li>
+
+    </ul>
+    
+  </nav>
+
+  <!-- Page Content -->
+  <section class="page-content">
+    <h2>Your Shopping Cart</h2>
+
+    <div class="cart-items">
+      <!-- Example Cart Item -->
+      <div class="cart-item">
+        <img src="Img/product1.jpg" alt="Product 1">
+        <div class="cart-info">
+          <h3>Product Name 1</h3>
+          <p>Quantity: 1</p>
+          <p>Price: $49.99</p>
+          <button class="btn remove-item">Remove</button>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="Img/product2.jpg" alt="Product 2">
+        <div class="cart-info">
+          <h3>Product Name 2</h3>
+          <p>Quantity: 2</p>
+          <p>Price: $59.99</p>
+          <button class="btn remove-item">Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-summary">
+      <h3>Total: $169.97</h3>
+      <button class="btn checkout-btn">Proceed to Checkout</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 C-Block. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="Index.html">Home</a>
+        <a href="clothing.html">Clothing</a>
+        <a href="community.html">Community</a>
+        <a href="join.html">Join</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
